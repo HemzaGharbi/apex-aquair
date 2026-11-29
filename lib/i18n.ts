@@ -29,7 +29,7 @@ const fr = {
     "Attestation d'aptitude à la manipulation des fluides frigorigènes",
     "Habilitations électriques B1, B2V, BV & travail en hauteur",
   ],
-  qual2Title: "Secteur marin & terre",
+  qual2Title: "Secteur maritime et terrestre.",
   qual2: [
     "Yachts & unités maritimes (monoblocs, chillers, fan coils, eau de mer...)",
     "Climatisation, pompes à chaleur, ballons thermodynamiques, caves à vin",
@@ -149,7 +149,7 @@ const en: Dict = {
     "Certified refrigerant handling license",
     "Electrical clearances B1, B2V, BV & working at height",
   ],
-  qual2Title: "Marine & land HVAC",
+  qual2Title: "Marine and HVAC",
   qual2: [
     "Yachts & marine units (self-contained, chillers, fan coils, seawater pumps...)",
     "Air conditioning, heat pumps, thermodynamic water heaters, wine cellars",
