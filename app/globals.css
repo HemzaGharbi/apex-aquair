@@ -69,6 +69,7 @@ body {
   /* background-repeat: no-repeat; */
   background-size: cover, 70%;
   background-position: center;
+  background-size: cover, cover;
 }
 @media (min-width: 768px) {
   .hero-bg {

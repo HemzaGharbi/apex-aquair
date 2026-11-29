@@ -75,13 +75,11 @@ export default function RequestForm() {
     ) =>
       setF((p) => ({ ...p, [k]: e.target.value }));
 
-  // Ism l'équipement kif kayban l'client (w "Autre : ...")
   const eqName = (eq: Equipment) =>
     eq.id === OTHER_EQ.id
       ? `${t.eq.other}${otherText.trim() ? ` : ${otherText.trim()}` : ""}`
       : t.eq[eq.id];
 
-  // multi-choix: types w équipements
   function toggleType(k: ServiceType) {
     setTypes((p) => (p.includes(k) ? p.filter((x) => x !== k) : [...p, k]));
   }
@@ -143,7 +141,6 @@ export default function RequestForm() {
       language: lang.toUpperCase(),
       types,
       equipments: selected.map((x) => ({
-        // l'email kaywsel dima b l'français l'technicien
         name: x.id === OTHER_EQ.id ? `Autre : ${otherText.trim()}` : x.fr,
         category: x.cat,
         quantity: Math.max(1, Number(qty[x.id] ?? "1") || 1),
@@ -197,12 +194,28 @@ export default function RequestForm() {
   }
 
   return (
-    <section id="formulaire" className="px-4 py-8 sm:py-[46px]">
+    <section
+      id="formulaire"
+      className="px-4 py-8 sm:py-[46px]"
+      style={{
+        backgroundImage:
+          "linear-gradient(rgba(26,29,33,.85), rgba(26,29,33,.85)), url('/')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+    >
       <div className="mx-auto max-w-page">
         <h2 className="section-title">{t.formTitle}</h2>
 
-        <div className="card">
-          {/* Header dyal l'étapes */}
+        <div
+          className="card"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(26,29,33,.85), rgba(26,29,33,.85)), url('/clim.jpeg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        >
           <div className="mb-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-sm font-bold text-turq sm:text-base">
             <span>{t.stepOf.replace("{n}", String(step))}</span>
             <span>{t.stepTitles[step - 1]}</span>
