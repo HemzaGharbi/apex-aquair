@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  overflow-x: hidden;
+}
+
+@layer components {
+  .pcb-line {
+    @apply my-6 h-0.5 opacity-70;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      #c88a55,
+      #24c6d8,
+      transparent
+    );
+  }
+  .card {
+    @apply rounded-2xl border border-silver/15 bg-card p-4 sm:p-5;
+    background-image:
+      linear-gradient(rgba(34, 38, 44, 0.85), rgba(34, 38, 44, 0.85)),
+      url("/aa.jpeg");
+    background-size: cover;
+    background-position: center;
+  }
+  .section-title {
+    @apply mb-5 border-s-4 border-copper ps-3 text-[1.15rem] uppercase tracking-wider text-silver sm:text-[1.4rem];
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-transparent px-5 py-3 text-[0.95rem] font-bold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-turq text-[#0B1013] hover:bg-[#38D4E6];
+  }
+  .btn-secondary {
+    @apply border-silver/15 bg-card text-silver;
+  }
+  .choice-btn {
+    @apply rounded-xl border border-silver/15 bg-field p-4 text-start font-bold text-silver transition;
+  }
+  .choice-btn[data-selected="true"] {
+    @apply border-turq bg-turq/15 text-white;
+  }
+  .input {
+    @apply w-full rounded-[10px] border border-silver/15 bg-field px-3.5 py-3 text-base text-silver focus:border-turq focus:outline-none;
+  }
+  .list-clean li::before {
+    content: "▪ ";
+    @apply font-bold text-turq;
+  }
+}
+
+.force-ltr {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+
+.hero-bg {
+  background-color: #15181c;
+  background-image:
+    linear-gradient(rgba(26, 29, 33, 0.8), rgba(26, 29, 33, 0.8)),
+    url("/aa.jpeg");
+  /* background-repeat: no-repeat; */
+  background-size: cover, 70%;
+  background-position: center;
+  background-size: cover, cover;
+}
+@media (min-width: 768px) {
+  .hero-bg {
+    background-size: cover, 70%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
