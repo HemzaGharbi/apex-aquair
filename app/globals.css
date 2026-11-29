@@ -41,10 +41,10 @@ body {
     @apply border-silver/15 bg-card text-silver;
   }
   .choice-btn {
-    @apply rounded-xl border border-silver/15 bg-field p-4 text-start font-bold text-silver transition;
+    @apply border-gray-500 bg-turq/15 text-white rounded-xl border p-4 text-start transition
   }
   .choice-btn[data-selected="true"] {
-    @apply border-turq bg-turq/15 text-white;
+    @apply rounded-xl border border-silver/15 bg-turq/70 p-4 text-start font-bold text-black transition;
   }
   .input {
     @apply w-full rounded-[10px] border border-silver/15 bg-field px-3.5 py-3 text-base text-silver focus:border-turq focus:outline-none;
