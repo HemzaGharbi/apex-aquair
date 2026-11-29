@@ -14,8 +14,24 @@ export default function TopStage() {
       id="top"
       className="hero-bg relative overflow-hidden border-b border-silver/15"
     >
+      <video
+        className="hero-video pointer-events-none absolute inset-0 h-full w-full object-cover"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        poster="/aa.jpeg"
+        aria-hidden="true"
+      >
+        <source src="/hero.webm" type="video/webm" />
+        <source src="/vid.mp4" type="video/mp4" />
+      </video>
+
+      <div className="pointer-events-none absolute inset-0 bg-[#1A1D21]/75" />
+
       <div className="relative z-10">
-        <header className="border-b border-silver/10 bg-[#111418]/35 backdrop-blur-sm">
+        <header className="border-b border-silver/10 bg-[#111418]/50 backdrop-blur-sm">
           <div className="mx-auto flex max-w-page flex-wrap items-center gap-2 px-4 py-3 sm:gap-3">
             {/* Logo + nom */}
             <a
@@ -24,7 +40,6 @@ export default function TopStage() {
             >
               <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-[11px] border border-copper bg-field/90 text-sm font-extrabold text-copper sm:h-12 sm:w-12">
                 {logoOk ? (
-                  // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src="/aq.jpg"
                     alt="APEX AQUAIR"
@@ -42,7 +57,7 @@ export default function TopStage() {
               </span>
             </a>
 
-            {/* Langues: f l'mobile kaybqa m3a l'logo f nafs l'ssatr */}
+            {/* Langues */}
             <div
               dir="ltr"
               className="order-2 ms-auto flex gap-1 rounded-lg border border-silver/15 bg-field/80 p-1 sm:order-3 sm:ms-0"
@@ -64,7 +79,7 @@ export default function TopStage() {
               ))}
             </div>
 
-            {/* Urgence: f l'mobile ssatr kamel taht */}
+            {/* Urgence */}
             <a
               href={waUrl}
               target="_blank"
@@ -87,8 +102,10 @@ export default function TopStage() {
             <p className="mb-3.5 max-w-[720px] text-base text-silver sm:text-[1.04rem]">
               {t.heroDesc}
             </p>
-            <p className="mb-6 text-[0.88rem] font-bold text-turq sm:text-[0.92rem]">
-              <a href="#formulaire" className="text-black">{t.langsSpoken} </a>
+            <p className="mb-6 max-w-[720px] text-[0.88rem] font-bold sm:text-[0.92rem]">
+              <a href="#formulaire" className="text-turq hover:underline">
+                {t.langsSpoken}
+              </a>
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a

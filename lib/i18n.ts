@@ -6,9 +6,10 @@ const fr = {
   topUrgence: "Urgence WhatsApp • 07 80 16 52 46",
   badge: "Var (83) • Alpes-Maritimes (06) • Bouches-du-Rhône (13)",
   slogan:
-    "PRÉCISION CLIMATIQUE EN MER COMME À TERRE MAÎTRISE THERMIQUE & GÉNIE CLIMATIQUE -CVC.",
+    "Précision climatique en mer comme à terre : maîtrise thermique & génie climatique (CVC).",
   metaTitle: "APEX AQUAIR — Précision climatique, en mer comme à terre.",
-  metaDescription: "",
+  metaDescription:
+    "Frigoriste spécialiste marin (yachts, navires) et résidentiel / commercial haut de gamme : installation, entretien et dépannage climatique et frigorifique. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   heroDesc:
     "Frigoriste spécialiste marin (yachts, navires) et résidentiel /commercial haut de gamme. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   langsSpoken:
@@ -19,9 +20,9 @@ const fr = {
   pricingTitle: "Tarification transparente",
   pricingText:
     "Tarification sur mesure, ajustée à votre parc d’équipements et à votre situation, sans prix fixe affiché. Chaque intervention est validée avec vous avant le déplacement.",
-  qualTitle: "Qualifications & zones d'intervention",
   pricingText2:
     "Diagnostic primaire par téléphone : avant toute intervention, un appel permet de cerner la panne et de préparer le déplacement.",
+  qualTitle: "Qualifications & zones d'intervention",
   qual1Title: "Certifications techniques",
   qual1: [
     "CAP Climatisation et Conditionnement d'Air",
@@ -48,6 +49,7 @@ const fr = {
     "Détails & descriptif",
     "Coordonnées",
   ],
+  s1Label: "Choisissez le type d'intervention",
   s1Hint: "Vous pouvez sélectionner plusieurs types d'intervention.",
   types: {
     installation: "Installation",
@@ -61,6 +63,7 @@ const fr = {
     hvac: "Génie Climatique / CVC",
     commercial: "Froid commercial",
   },
+  catOther: "Autre",
   eq: {
     monobloc: "Monobloc",
     chiller: "Chiller",
@@ -75,7 +78,10 @@ const fr = {
     wine: "Cave à vin",
     coldroom: "Chambre froide",
     displayfridge: "Frigo vitrine",
+    other: "Autre équipement",
   } as Record<string, string>,
+  otherLabel: "Précisez l'équipement",
+  otherPlaceholder: "Ex. Pompe a chaleur piscine.",
   qtyTitle: "Nombre d'appareils pour chaque équipement sélectionné",
   qtyLabel: "Nombre d'appareils",
   brandLabel: "Marque",
@@ -103,6 +109,7 @@ const fr = {
   sendError: "L'envoi a échoué. Réessayez ou utilisez Urgence WhatsApp.",
   errType: "Veuillez sélectionner un type d'intervention.",
   errEq: "Veuillez sélectionner au moins un équipement.",
+  errOther: "Veuillez préciser l'équipement « Autre ».",
   errQty:
     "Veuillez indiquer un nombre d'appareils (au moins 1) pour chaque équipement sélectionné.",
   errPhotos: "Vous pouvez ajouter au maximum 3 photos.",
@@ -119,20 +126,22 @@ const en: Dict = {
   ...fr,
   topUrgence: "WhatsApp Emergency • 07 80 16 52 46",
   slogan:
-    "CLIMATE PRECISION AT SEA AND ON LAND: THERMAL CONTROL & HVAC ENGINEERING.",
+    "Climate precision at sea and on land: thermal control & HVAC engineering.",
   metaTitle: "APEX AQUAIR — Climate precision, at sea and on land.",
   metaDescription:
-    "Installation, maintenance, diagnostics and HVAC/refrigeration repair for yachts, vessels, residences and commercial spaces. Var, Alpes-Maritimes, Bouches-du-Rhône.",
+    "Refrigeration specialist for the marine sector (yachts, vessels) and high-end residential / commercial: HVAC and refrigeration installation, maintenance and repair. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   heroDesc:
     "Refrigeration specialist for the marine sector (yachts, vessels) as well as high-end residential and commercial applications. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   langsSpoken:
-    "VIP package for 5 or more machines: priority service, emergency response within a maximum of 3 days, and subsequent custom-tailored adjustments",
+    "VIP package for 5 or more machines: priority service, emergency response within 3 days maximum, then custom-tailored adjustments.",
   ctaForm: "Request service",
   ctaWa: "WhatsApp Emergency",
   waMsg: "Hello APEX AQUAIR, I need urgent HVAC/refrigeration assistance.",
   pricingTitle: "Transparent pricing",
   pricingText:
-    "Transparent pricing tailored to each job, agreed with you before dispatch. You pay for actual time worked, with no surprises.",
+    "Tailored pricing, adjusted to your equipment fleet and your situation, with no fixed price displayed. Each job is agreed with you before we travel.",
+  pricingText2:
+    "Initial phone diagnosis: before any visit, a call helps pinpoint the fault and prepare the trip.",
   qualTitle: "Qualifications & service areas",
   qual1Title: "Technical credentials",
   qual1: [
@@ -160,6 +169,7 @@ const en: Dict = {
     "Details & description",
     "Contact info",
   ],
+  s1Label: "Select the type of service",
   s1Hint: "You can select several types of service.",
   types: {
     installation: "Installation",
@@ -173,6 +183,7 @@ const en: Dict = {
     hvac: "Climate Engineering / HVAC",
     commercial: "Commercial refrigeration",
   },
+  catOther: "Other",
   eq: {
     monobloc: "Monobloc",
     chiller: "Chiller",
@@ -187,7 +198,10 @@ const en: Dict = {
     wine: "Wine cellar",
     coldroom: "Cold room",
     displayfridge: "Display fridge",
+    other: "Other equipment",
   },
+  otherLabel: "Specify the equipment",
+  otherPlaceholder: "E.g. Swimming pool heat pump.",
   qtyTitle: "Number of units for each selected item",
   qtyLabel: "Number of units",
   brandLabel: "Brand",
@@ -215,6 +229,7 @@ const en: Dict = {
   sendError: "Sending failed. Try again or use WhatsApp Emergency.",
   errType: "Please select a service type.",
   errEq: "Please select at least one piece of equipment.",
+  errOther: 'Please specify the "Other" equipment.',
   errQty: "Please enter a unit count (at least 1) for each selected item.",
   errPhotos: "You can upload up to 3 photos.",
   errCoords:
@@ -229,10 +244,10 @@ const ru: Dict = {
   topUrgence: "Срочно WhatsApp • 07 80 16 52 46",
   badge: "Вар (83) • Приморские Альпы (06) • Буш-дю-Рон (13)",
   slogan:
-    "Точный контроль климата — как в море, так и на суше. Управление температурным режимом и климатические системы (HVAC).",
+    "Точный контроль климата — в море и на суше: управление температурным режимом и климатические системы (HVAC).",
   metaTitle: "APEX AQUAIR — Климатическая точность на море и на суше.",
   metaDescription:
-    "Монтаж, обслуживание, диагностика и ремонт систем кондиционирования и холода для яхт, судов, домов и бизнеса. Вар, Приморские Альпы, Буш-дю-Рон.",
+    "Специалист по холодильному оборудованию: морской сектор (яхты, суда), жилые и коммерческие объекты премиум-класса. Монтаж, обслуживание и ремонт. Вар, Приморские Альпы, Буш-дю-Рон.",
   heroDesc:
     "Специалист по холодильному оборудованию: морской сектор (яхты, суда), а также жилые и коммерческие объекты премиум-класса. Департаменты Вар, Приморские Альпы, Буш-дю-Рон.",
   langsSpoken:
@@ -243,7 +258,9 @@ const ru: Dict = {
     "Здравствуйте, APEX AQUAIR! Нужен срочный выезд по кондиционированию / холоду.",
   pricingTitle: "Прозрачные цены",
   pricingText:
-    "Прозрачные цены под каждую задачу, согласованные с вами до выезда. Вы платите за фактически затраченное время без скрытых доплат.",
+    "Индивидуальная стоимость с учётом вашего парка оборудования и вашей ситуации, без фиксированных цен. Каждый выезд согласовывается с вами заранее.",
+  pricingText2:
+    "Первичная диагностика по телефону: перед любым выездом звонок помогает определить неисправность и подготовиться к визиту.",
   qualTitle: "Квалификация и регионы",
   qual1Title: "Техническая квалификация",
   qual1: [
@@ -266,6 +283,7 @@ const ru: Dict = {
   formTitle: "Заявка на выезд",
   stepOf: "Шаг {n} / 4",
   stepTitles: ["Тип работ", "Оборудование", "Детали и описание", "Контакты"],
+  s1Label: "Выберите тип работ",
   s1Hint: "Можно выбрать несколько типов работ.",
   types: {
     installation: "Монтаж",
@@ -279,6 +297,7 @@ const ru: Dict = {
     hvac: "Климатические системы / ОВК",
     commercial: "Коммерческий холод",
   },
+  catOther: "Другое",
   eq: {
     monobloc: "Моноблок (Monobloc)",
     chiller: "Чиллер (Chiller)",
@@ -293,7 +312,10 @@ const ru: Dict = {
     wine: "Винный шкаф / погреб",
     coldroom: "Холодильная камера",
     displayfridge: "Холодильная витрина",
+    other: "Другое оборудование",
   },
+  otherLabel: "Укажите оборудование",
+  otherPlaceholder: "Напр. Тепловой насос для бассейна.",
   qtyTitle: "Количество единиц для каждого выбранного оборудования",
   qtyLabel: "Количество",
   brandLabel: "Марка (Brand)",
@@ -321,6 +343,7 @@ const ru: Dict = {
   sendError: "Не удалось отправить. Повторите попытку или напишите в WhatsApp.",
   errType: "Выберите тип работ.",
   errEq: "Выберите хотя бы одно оборудование.",
+  errOther: "Укажите оборудование в пункте «Другое».",
   errQty:
     "Укажите количество (не менее 1) для каждого выбранного оборудования.",
   errPhotos: "Можно прикрепить не более 3 фотографий.",
@@ -340,7 +363,7 @@ const ar: Dict = {
     "دقة التحكم في المناخ، في البحر وعلى اليابسة: الإدارة الحرارية والهندسة المناخية (HVAC).",
   metaTitle: "APEX AQUAIR — دقة مناخية، في البحر كما في البر.",
   metaDescription:
-    "تركيب وصيانة وتشخيص وإصلاح التبريد والتكييف لليخوت والسفن والمنازل والمنشآت التجارية. الفار، الألب البحرية، بوش دو رون.",
+    "فني تبريد متخصص في القطاع البحري (اليخوت والسفن) والقطاع السكني والتجاري الفاخر: تركيب وصيانة وإصلاح التكييف والتبريد. الفار، الألب البحرية، بوش دو رون.",
   heroDesc:
     "فني تبريد متخصص في القطاع البحري (اليخوت والسفن) والقطاع السكني/التجاري الفاخر. مناطق: فار (Var)، ألب-ماريتيم (Alpes-Maritimes)، وبوش-دو-رون (Bouches-du-Rhône).",
   langsSpoken:
@@ -350,7 +373,9 @@ const ar: Dict = {
   waMsg: "مرحباً APEX AQUAIR، أحتاج إلى تدخل عاجل في التكييف أو التبريد.",
   pricingTitle: "تسعير واضح وشفاف",
   pricingText:
-    "تسعير واضح ومناسب لكل تدخل ويتم الاتفاق عليه معك قبل التنقل. تدفع مقابل الوقت الفعلي للعمل دون مفاجآت.",
+    "تسعير مخصص يتناسب مع أجهزتك ووضعك، دون أسعار ثابتة معلنة. يتم الاتفاق على كل تدخل معك قبل التنقل.",
+  pricingText2:
+    "تشخيص أولي عبر الهاتف: قبل أي تدخل، تتيح مكالمة هاتفية تحديد العطل والتحضير للتنقل.",
   qualTitle: "المؤهلات ومناطق العمل",
   qual1Title: "الشهادات الفنية",
   qual1: [
@@ -373,6 +398,7 @@ const ar: Dict = {
   formTitle: "طلب تدخل فني",
   stepOf: "الخطوة {n} / 4",
   stepTitles: ["نوع التدخل", "المعدة", "التفاصيل والوصف", "بيانات التواصل"],
+  s1Label: "اختر نوع التدخل",
   s1Hint: "يمكنك اختيار أكثر من نوع تدخل.",
   types: {
     installation: "تركيب",
@@ -386,6 +412,7 @@ const ar: Dict = {
     hvac: "هندسة المناخ / التدفئة والتهوية وتكييف الهواء",
     commercial: "التبريد التجاري",
   },
+  catOther: "أخرى",
   eq: {
     monobloc: "مونوبلوك (Monobloc)",
     chiller: "تشيلر (Chiller)",
@@ -400,7 +427,10 @@ const ar: Dict = {
     wine: "قبو نبيذ",
     coldroom: "غرفة تبريد",
     displayfridge: "ثلاجة عرض",
+    other: "معدة أخرى",
   },
+  otherLabel: "حدد المعدة",
+  otherPlaceholder: "مثال: مضخة حرارية للمسبح.",
   qtyTitle: "عدد الأجهزة لكل معدة تم اختيارها",
   qtyLabel: "عدد الأجهزة",
   brandLabel: "الماركة (Brand)",
@@ -427,6 +457,7 @@ const ar: Dict = {
   sendError: "فشل الإرسال. أعد المحاولة أو استخدم واتساب الطوارئ.",
   errType: "يرجى اختيار نوع التدخل.",
   errEq: "يرجى اختيار معدة واحدة على الأقل.",
+  errOther: "يرجى تحديد المعدة في خانة «أخرى».",
   errQty: "يرجى إدخال عدد الأجهزة (1 على الأقل) لكل معدة مختارة.",
   errPhotos: "يمكنك إرفاق 3 صور كحد أقصى.",
   errCoords: "يرجى ملء الحقول الإلزامية (الاسم، الهاتف، العنوان أو الميناء).",

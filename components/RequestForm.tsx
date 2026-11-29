@@ -1,7 +1,13 @@
 "use client";
 import { useMemo, useState, type FormEvent } from "react";
 import { useLang } from "./LangProvider";
-import { CATEGORIES, EQUIPMENTS, GASES, type Equipment } from "@/lib/equipment";
+import {
+  CATEGORIES,
+  EQUIPMENTS,
+  GASES,
+  OTHER_EQ,
+  type Equipment,
+} from "@/lib/equipment";
 
 type ServiceType = "installation" | "depannage" | "entretien";
 type Status = "idle" | "sending" | "sent" | "error";
@@ -31,6 +37,7 @@ export default function RequestForm() {
   const [step, setStep] = useState(1);
   const [types, setTypes] = useState<ServiceType[]>([]);
   const [selected, setSelected] = useState<Equipment[]>([]);
+  const [otherText, setOtherText] = useState("");
   const [qty, setQty] = useState<Record<string, string>>({});
   const [files, setFiles] = useState<File[]>([]);
   const [leak, setLeak] = useState(false);
@@ -56,6 +63,7 @@ export default function RequestForm() {
     () => selected.some((e) => e.cat === "marine"),
     [selected],
   );
+  const hasOther = selected.some((e) => e.id === OTHER_EQ.id);
   const hasDepannage = types.includes("depannage");
 
   const set =
@@ -66,6 +74,12 @@ export default function RequestForm() {
       >,
     ) =>
       setF((p) => ({ ...p, [k]: e.target.value }));
+
+  // Ism l'équipement kif kayban l'client (w "Autre : ...")
+  const eqName = (eq: Equipment) =>
+    eq.id === OTHER_EQ.id
+      ? `${t.eq.other}${otherText.trim() ? ` : ${otherText.trim()}` : ""}`
+      : t.eq[eq.id];
 
   // multi-choix: types w équipements
   function toggleType(k: ServiceType) {
@@ -84,7 +98,10 @@ export default function RequestForm() {
     setError("");
     const fail = (m: string) => (setError(m), false);
     if (step === 1 && types.length === 0) return fail(t.errType);
-    if (step === 2 && selected.length === 0) return fail(t.errEq);
+    if (step === 2) {
+      if (selected.length === 0) return fail(t.errEq);
+      if (hasOther && !otherText.trim()) return fail(t.errOther);
+    }
     if (step === 3) {
       if (!selected.every((e) => Number(qty[e.id] ?? "1") >= 1))
         return fail(t.errQty);
@@ -126,7 +143,8 @@ export default function RequestForm() {
       language: lang.toUpperCase(),
       types,
       equipments: selected.map((x) => ({
-        name: x.fr,
+        // l'email kaywsel dima b l'français l'technicien
+        name: x.id === OTHER_EQ.id ? `Autre : ${otherText.trim()}` : x.fr,
         category: x.cat,
         quantity: Math.max(1, Number(qty[x.id] ?? "1") || 1),
       })),
@@ -211,7 +229,7 @@ export default function RequestForm() {
             {step === 1 && (
               <div>
                 <Label>
-                  {t.s1Hint} <Req />
+                  {t.s1Label} <Req />
                 </Label>
                 <p className="mb-3 text-[0.92rem] text-muted">{t.s1Hint}</p>
                 <div className="grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-3">
@@ -258,6 +276,39 @@ export default function RequestForm() {
                     </div>
                   </div>
                 ))}
+
+                {/* Autre */}
+                <div className="mb-[18px]">
+                  <span className="mb-2 block text-[0.9rem] font-bold uppercase text-copper">
+                    {t.catOther}
+                  </span>
+                  <div className="grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-3">
+                    <button
+                      type="button"
+                      className="choice-btn"
+                      data-selected={hasOther}
+                      aria-pressed={hasOther}
+                      onClick={() => toggleEquipment(OTHER_EQ)}
+                    >
+                      {t.eq.other}
+                    </button>
+                  </div>
+                  {hasOther && (
+                    <div className="mt-3">
+                      <Label htmlFor="other">
+                        {t.otherLabel} <Req />
+                      </Label>
+                      <input
+                        id="other"
+                        className="input"
+                        maxLength={100}
+                        placeholder={t.otherPlaceholder}
+                        value={otherText}
+                        onChange={(e) => setOtherText(e.target.value)}
+                      />
+                    </div>
+                  )}
+                </div>
               </div>
             )}
 
@@ -273,14 +324,14 @@ export default function RequestForm() {
                         className="flex flex-wrap items-center justify-between gap-3 rounded-[10px] border border-silver/15 bg-field px-3.5 py-2.5"
                       >
                         <span className="min-w-0 flex-1 break-words">
-                          {t.eq[eq.id]}
+                          {eqName(eq)}
                         </span>
                         <input
                           type="number"
                           min={1}
                           step={1}
                           className="input force-ltr !w-[84px] shrink-0"
-                          aria-label={`${t.qtyLabel} - ${t.eq[eq.id]}`}
+                          aria-label={`${t.qtyLabel} - ${eqName(eq)}`}
                           value={qty[eq.id] ?? "1"}
                           onChange={(e) =>
                             setQty((p) => ({ ...p, [eq.id]: e.target.value }))

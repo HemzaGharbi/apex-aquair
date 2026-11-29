@@ -15,17 +15,11 @@ export default function InfoSections() {
       <div className="mx-auto max-w-page">
         <div className="card mb-6">
           <h2 className="section-title">{t.pricingTitle}</h2>
-
-          <ul className="list-clean grid list-none gap-2 text-[0.95rem] text-muted">
-            {pricingItems.map((item, idx) => (
-              <li key={idx} className="flex items-start gap-2">
-                
-
-                <span>{item}</span>
-              </li>
+          <ul className="list-clean grid list-none gap-2.5 text-[0.95rem] text-muted">
+            {pricingItems.map((item) => (
+              <li key={item}>{item}</li>
             ))}
           </ul>
-          <br />
         </div>
 
         <h2 className="section-title">{t.qualTitle}</h2>
