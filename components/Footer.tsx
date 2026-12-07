@@ -11,7 +11,7 @@ import { useLang } from "./LangProvider";
 import { footerText } from "@/lib/footerText";
 import { EMAIL, PHONE_DISPLAY, PHONE_WA } from "@/lib/equipment";
 
-// les lien nbadlouham apres
+// les liens nbadlouham apres
 const SOCIALS = [
   { name: "Instagram", href: "https://instagram.com/", Icon: FaInstagram },
   { name: "Facebook", href: "https://facebook.com/", Icon: FaFacebookF },
@@ -67,9 +67,9 @@ export default function Footer() {
             <ul className="grid gap-2">
               {f.services.map((s) => (
                 <li key={s}>
-                  <a href="#formulaire" className={linkClass}>
+                  <Link href="/#formulaire" className={linkClass}>
                     {s}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -85,9 +85,9 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="#formulaire" className={linkClass}>
+                <Link href="/#formulaire" className={linkClass}>
                   {f.contact}
-                </a>
+                </Link>
               </li>
               <li>
                 <a
@@ -100,8 +100,11 @@ export default function Footer() {
                 </a>
               </li>
               <li dir="ltr">
-                <a href={`mailto:${EMAIL}`} className={linkClass}>
-                  {EMAIL}
+                <a
+                  href={`tel:${PHONE_WA.startsWith("+") ? PHONE_WA : `+${PHONE_WA}`}`}
+                  className={linkClass}
+                >
+                  {PHONE_DISPLAY}
                 </a>
               </li>
               <li dir="ltr">
@@ -125,17 +128,20 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/confidentialite" className={linkClass}>
+                <Link
+                  href="/politique-de-confidentialite"
+                  className={linkClass}
+                >
                   {f.privacy}
                 </Link>
               </li>
               <li>
-                <Link href="/securite" className={linkClass}>
+                <Link href="/securite-des-donnees" className={linkClass}>
                   {f.security}
                 </Link>
               </li>
               <li>
-                <Link href="/conditions" className={linkClass}>
+                <Link href="/conditions-generales" className={linkClass}>
                   {f.terms}
                 </Link>
               </li>
