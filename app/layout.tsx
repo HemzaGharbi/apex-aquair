@@ -10,10 +10,21 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title:
-    "APEX AQUAIR — PRÉCISION CLIMATIQUE EN MER COMME À TERRE MAÎTRISE THERMIQUE & GÉNIE CLIMATIQUE -CVC.",
+  metadataBase: new URL("https://apexaquair.com"),
+  title: "APEX AQUAIR — Précision climatique, en mer comme à terre.",
+  description:
+    "Installation, entretien, diagnostic et dépannage frigorifique et climatique pour yachts, navires, résidences et locaux professionnels. Var, Alpes-Maritimes, Bouches-du-Rhône.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "APEX AQUAIR",
+    description: "Précision climatique, en mer comme à terre.",
+    url: "https://apexaquair.com",
+    siteName: "APEX AQUAIR",
+    locale: "fr_FR",
+    type: "website",
+    images: ["/aa.jpeg"],
+  },
 };
-
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="fr" dir="ltr">
