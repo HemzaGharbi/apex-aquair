@@ -41,7 +41,7 @@ export default function MentionsLegalesPage() {
       <section className="space-y-2">
         <h2 className="text-xl font-medium">Hébergement</h2>
         <p>
-          Le site est hébergé par <strong>Vercel Inc.</strong>, fournisseur
+          Le site est hébergé par <strong>OVHcloud.</strong>, fournisseur
           d&apos;infrastructure cloud et d&apos;hébergement web.
         </p>
       </section>
@@ -61,7 +61,7 @@ export default function MentionsLegalesPage() {
         <h2 className="text-xl font-medium">Responsabilité</h2>
         <p>
           Les informations diffusées sur ce site sont fournies à titre indicatif
-          et peuvent évoluer. <strong>Apea aquAir</strong> veille à
+          et peuvent évoluer. <strong>Apex aquAir</strong> veille à
           l&apos;exactitude des informations publiées mais ne saurait être tenue
           responsable d&apos;omissions, d&apos;inexactitudes ou d&apos;une
           indisponibilité temporaire du service.

@@ -117,7 +117,7 @@ const fr = {
     "Veuillez remplir les champs obligatoires (Nom, Téléphone, Adresse ou port).",
   errBoat: "Veuillez indiquer le nom du bateau.",
   errRgpd: "Veuillez cocher la case RGPD obligatoire.",
-  legal: "Mentions légales & RGPD : Nom légal à compléter — SIRET à compléter.",
+  legal: "Mentions légales & RGPD : Apex aquAir — SIRET: 13308436800017.",
 };
 
 export type Dict = typeof fr;
@@ -236,7 +236,7 @@ const en: Dict = {
     "Please fill in the required fields (Name, Phone, Address or port).",
   errBoat: "Please enter the boat name.",
   errRgpd: "Please tick the required GDPR box.",
-  legal: "Legal & GDPR: Legal name to be added — SIRET to be added.",
+  legal: "Legal & GDPR: Apex aquAir — SIRET: 13308436800017.",
 };
 
 const ru: Dict = {
@@ -350,8 +350,7 @@ const ru: Dict = {
   errCoords: "Заполните обязательные поля (Имя, Телефон, Адрес или порт).",
   errBoat: "Укажите название судна.",
   errRgpd: "Отметьте обязательное согласие RGPD.",
-  legal:
-    "Правовая информация и RGPD: Юридическое название и SIRET будут добавлены.",
+  legal: "Правовая информация и RGPD: Apex aquAir — SIRET: 13308436800017.",
 };
 
 const ar: Dict = {
@@ -463,7 +462,7 @@ const ar: Dict = {
   errCoords: "يرجى ملء الحقول الإلزامية (الاسم، الهاتف، العنوان أو الميناء).",
   errBoat: "يرجى إدخال اسم القارب / اليخت.",
   errRgpd: "يرجى تحديد خانة الموافقة الإلزامية (RGPD).",
-  legal: "الإشعارات القانونية و RGPD: سيتم إضافة الاسم القانوني ورقم SIRET.",
+  legal: "الإشعارات القانونية و RGPD: Apex aquAir — SIRET: 13308436800017.",
 };
 
 export const dict: Record<Lang, Dict> = { fr, en, ru, ar };

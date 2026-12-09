@@ -18,7 +18,7 @@ export default function ConditionsGeneralesPage() {
         <h2 className="text-xl font-medium">Objet</h2>
         <p>
           Les présentes conditions régissent l&apos;utilisation du site{" "}
-          <strong>Apea aquAir</strong> (<strong>APEX AQUAIR</strong>) ainsi que
+          <strong>ApexaquAir.com</strong> (<strong>APEX AQUAIR</strong>) ainsi que
           les modalités générales de prise de contact et de prestation des
           services d&apos;installation, d&apos;entretien, de diagnostic et de
           dépannage frigorifique et climatique, en milieu maritime comme
@@ -54,7 +54,7 @@ export default function ConditionsGeneralesPage() {
         <h2 className="text-xl font-medium">Facturation</h2>
         <p>
           Les prestations font l&apos;objet d&apos;une facturation établie par{" "}
-          <strong>Tebaibia</strong> (<strong>Apea aquAir</strong>) selon les
+          <strong>Tebaibia</strong> (<strong>Apex aquAir</strong>) selon les
           conditions convenues lors de la commande ou de l&apos;intervention.
         </p>
       </section>
