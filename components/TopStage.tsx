@@ -41,7 +41,7 @@ export default function TopStage() {
               <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-[11px] border border-copper bg-field/90 text-sm font-extrabold text-copper sm:h-12 sm:w-12">
                 {logoOk ? (
                   <img
-                    src="/aq.jpg"
+                    src="/logo.jpeg"
                     alt="APEX AQUAIR"
                     className="h-full w-full object-cover"
                     onError={() => setLogoOk(false)}
@@ -84,7 +84,7 @@ export default function TopStage() {
               href={waUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="order-3 w-full rounded-lg border border-copper bg-field/80 px-3 py-2 text-center text-[0.82rem] font-bold text-silver transition hover:bg-copper/20 sm:order-2 sm:w-auto sm:py-[7px]"
+              className="order-3 w-full rounded-lg border border-copper bg-red-700/40 px-3 py-2 text-center text-[0.82rem] font-bold text-silver transition hover:bg-red-700 sm:order-2 sm:w-auto sm:py-[7px]"
             >
               {t.topUrgence}
             </a>
@@ -118,7 +118,7 @@ export default function TopStage() {
                 href={waUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn w-full border-copper bg-field/70 text-silver hover:bg-copper/20 sm:w-auto"
+                className="btn w-full border-yellow-400 bg-red-700/40 text-silver hover:bg-red-700 sm:w-auto"
               >
                 {t.ctaWa}
               </a>
