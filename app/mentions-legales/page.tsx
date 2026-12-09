@@ -18,7 +18,7 @@ export default function MentionsLegalesPage() {
         <h2 className="text-xl font-medium">Éditeur du site</h2>
         <p>
           Le présent site est édité par <strong>Tebaibia</strong>, exerçant sous
-          le nom commercial <strong>Apea aquAir</strong> (
+          le nom commercial <strong>Apex aquAir</strong> (
           <strong>APEX AQUAIR</strong>).
         </p>
         <ul className="list-disc space-y-1 pl-5 opacity-90">
