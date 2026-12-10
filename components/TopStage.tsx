@@ -21,7 +21,7 @@ export default function TopStage() {
         loop
         playsInline
         preload="metadata"
-        poster="/aa.jpeg"
+        poster="/logo.png"
         aria-hidden="true"
       >
         <source src="/hero.webm" type="video/webm" />
@@ -89,23 +89,27 @@ export default function TopStage() {
               {t.topUrgence}
             </a>
           </div>
+        
         </header>
+        
 
         <section className="px-4 pb-10 pt-8 sm:pb-16 sm:pt-[52px]">
           <div className="mx-auto w-full max-w-page">
             <div className="mb-4 inline-block rounded-2xl border border-blue-400 px-3 py-1.5 text-sm font-semibold text-white sm:rounded-full sm:text-xl">
               {t.badge}
             </div>
-            <h1 className="mb-3.5 break-words text-[clamp(1.6rem,6vw,3rem)] font-extrabold uppercase leading-tight tracking-wide text-silver">
+            <h1 className="mb-32 break-words text-[clamp(1.6rem,6vw,3rem)] font-extrabold uppercase leading-tight tracking-wide text-white">
               {t.slogan}
             </h1>
-            <p className="mb-3.5 max-w-[720px] text-base text-silver sm:text-[1.04rem]">
+            
+            <p className="mb-10 max-w-64 text-base text-white sm:text-[1.04rem]">
               {t.heroDesc}
             </p>
             <p className="mb-6 max-w-[720px] text-[0.88rem] font-bold sm:text-[0.92rem]">
-              <a href="#formulaire" className="text-turq hover:underline">
+              <a href="#formulaire" className="text-sky-500 hover:underline text-xl underline underline-offset-4">
                 {t.langsSpoken}
               </a>
+              
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a

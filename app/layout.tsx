@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     siteName: "APEX AQUAIR",
     locale: "fr_FR",
     type: "website",
-    images: ["/aa.jpeg"],
+    images: ["/icon.png"],
   },
 };
 export default function RootLayout({ children }: { children: ReactNode }) {
