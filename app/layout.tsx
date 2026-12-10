@@ -15,6 +15,10 @@ export const metadata: Metadata = {
   description:
     "Installation, entretien, diagnostic et dépannage frigorifique et climatique pour yachts, navires, résidences et locaux professionnels. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   alternates: { canonical: "/" },
+  icons: {
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     title: "APEX AQUAIR",
     description: "Précision climatique, en mer comme à terre.",
@@ -25,6 +29,7 @@ export const metadata: Metadata = {
     images: ["/icon.png"],
   },
 };
+
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="fr" dir="ltr">
