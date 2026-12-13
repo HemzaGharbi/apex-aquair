@@ -10,7 +10,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.apexaquair.com"),
+  metadataBase: new URL("https://apexaquair.com"),
   title: "APEX AQUAIR — Précision climatique, en mer comme à terre.",
   description:
     "Installation, entretien, diagnostic et dépannage frigorifique et climatique pour yachts, navires, résidences et locaux professionnels. Var, Alpes-Maritimes, Bouches-du-Rhône.",
