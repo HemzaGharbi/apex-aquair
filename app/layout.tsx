@@ -16,7 +16,10 @@ export const metadata: Metadata = {
     "Installation, entretien, diagnostic et dépannage frigorifique et climatique pour yachts, navires, résidences et locaux professionnels. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   alternates: { canonical: "/" },
   icons: {
-    icon: "/icon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/favicon-192.png", type: "image/png", sizes: "192x192" },
+    ],
     apple: "/apple-icon.png",
   },
   openGraph: {
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "APEX AQUAIR",
     locale: "fr_FR",
     type: "website",
-    images: ["/icon.png"],
+    images: [{ url: "/og.jpg", width: 1200, height: 630 }],
   },
 };
 

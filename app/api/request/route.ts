@@ -38,7 +38,6 @@ type Payload = {
   };
 };
 
-// kay7yyed les retours à la ligne w kay9ss l'tul
 const clean = (v: unknown, max = 200): string =>
   String(v ?? "")
     .replace(/[\r\n]+/g, " ")
@@ -52,7 +51,6 @@ const typesLabel = (types: ServiceType[]) =>
   types.map((k) => TYPE_FR[k]).join(" + ");
 
 function sanitize(p: Payload): Payload {
-  // kan7ebssou ghir les types l'ma3rufin, bla tkrar
   const types = Array.from(
     new Set(p.types.filter((k): k is ServiceType => k in TYPE_FR)),
   );
@@ -135,7 +133,6 @@ export async function POST(req: Request) {
 
     const form = await req.formData();
 
-    // Honeypot : on répond "ok" sans rien envoyer
     if (form.get("website")) return NextResponse.json({ ok: true });
 
     const raw = form.get("payload");
