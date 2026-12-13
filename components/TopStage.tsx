@@ -95,10 +95,10 @@ export default function TopStage() {
 
         <section className="px-4 pb-10 pt-8 sm:pb-16 sm:pt-[52px]">
           <div className="mx-auto w-full max-w-page">
-            <div className="mb-4 inline-block rounded-2xl border border-blue-400 px-3 py-1.5 text-sm font-semibold text-white sm:rounded-full sm:text-xl">
+            <div className="mb-2 inline-block rounded-2xl border border-blue-400 px-3 py-1.5 text-sm font-semibold text-white sm:rounded-full sm:text-xl">
               {t.badge}
             </div>
-            <h1 className="mb-32 break-words text-[clamp(1.6rem,6vw,3rem)] font-extrabold uppercase leading-tight tracking-wide text-white">
+            <h1 className="mb-24 break-words text-[clamp(1.6rem,6vw,3rem)] font-extrabold uppercase leading-tight tracking-wide text-white">
               {t.slogan}
             </h1>
             
