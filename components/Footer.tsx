@@ -35,11 +35,13 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* Brand + réseaux */}
           <div>
-            <strong className="text-lg text-silver">
-              <span className="text-yellow-700">APEX</span>{" "}
-              <span className="text-blue-500">AQU</span>
-              <span className="text-red-500">AIR</span>
-            </strong>
+            <span className="text-[0.95rem] tracking-[0.08em] sm:text-[1.02rem] font-bold">
+              <span className="text-yellow-700">Apex</span>{" "}
+              <span className="text-blue-500">aqu</span>
+              <span className="text-red-500">
+                A<span className="text-white">ir</span>
+              </span>
+            </span>
             <p className="mt-1 text-silver">{t.slogan}</p>
             <p className="mt-3 max-w-xs">{f.about}</p>
 

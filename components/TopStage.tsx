@@ -50,10 +50,13 @@ export default function TopStage() {
                   "A"
                 )}
               </div>
-              <span className="text-[0.95rem] font-extrabold uppercase tracking-[0.08em] sm:text-[1.02rem]">
-                <span className="text-yellow-700">APEX</span>{" "}
-                <span className="text-blue-500">AQU</span>
-                <span className="text-red-500">AIR</span>
+
+              <span className="text-[0.95rem] tracking-[0.08em] sm:text-[1.02rem] font-bold">
+                <span className="text-yellow-700">Apex</span>{" "}
+                <span className="text-blue-500">aqu</span>
+                <span className="text-red-500">
+                  A<span className="text-white">ir</span>
+                </span>
               </span>
             </a>
 
@@ -89,9 +92,7 @@ export default function TopStage() {
               {t.topUrgence}
             </a>
           </div>
-        
         </header>
-        
 
         <section className="px-4 pb-10 pt-8 sm:pb-16 sm:pt-[52px]">
           <div className="mx-auto w-full max-w-page">
@@ -101,15 +102,17 @@ export default function TopStage() {
             <h1 className="mb-24 break-words text-[clamp(1.6rem,6vw,3rem)] font-extrabold uppercase leading-tight tracking-wide text-white">
               {t.slogan}
             </h1>
-            
+
             <p className="mb-10 max-w-64 text-base text-white sm:text-[1.04rem]">
               {t.heroDesc}
             </p>
             <p className="mb-6 max-w-[720px] text-[0.88rem] font-bold sm:text-[0.92rem]">
-              <a href="#formulaire" className="text-sky-500 hover:underline text-xl underline underline-offset-4">
+              <a
+                href="#formulaire"
+                className="text-copper hover:underline text-xl underline underline-offset-4"
+              >
                 {t.langsSpoken}
               </a>
-              
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
