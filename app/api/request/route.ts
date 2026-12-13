@@ -12,6 +12,7 @@ const TYPE_FR = {
   installation: "Installation",
   depannage: "Dépannage",
   entretien: "Entretien",
+  diagnostic: "Diagnostic",
 } as const;
 type ServiceType = keyof typeof TYPE_FR;
 

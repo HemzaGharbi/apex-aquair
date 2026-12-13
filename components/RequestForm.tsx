@@ -9,7 +9,7 @@ import {
   type Equipment,
 } from "@/lib/equipment";
 
-type ServiceType = "installation" | "depannage" | "entretien";
+type ServiceType = "installation" | "depannage" | "entretien" | "diagnostic";
 type Status = "idle" | "sending" | "sent" | "error";
 
 const Opt = ({ children }: { children: string }) => (
@@ -64,7 +64,8 @@ export default function RequestForm() {
     [selected],
   );
   const hasOther = selected.some((e) => e.id === OTHER_EQ.id);
-  const hasDepannage = types.includes("depannage");
+  const hasDepannage =
+    types.includes("depannage") || types.includes("diagnostic");
 
   const set =
     (k: keyof typeof f) =>
@@ -179,7 +180,12 @@ export default function RequestForm() {
     }
   }
 
-  const typeKeys: ServiceType[] = ["installation", "depannage", "entretien"];
+  const typeKeys: ServiceType[] = [
+    "installation",
+    "depannage",
+    "entretien",
+    "diagnostic",
+  ];
 
   if (status === "sent") {
     return (
