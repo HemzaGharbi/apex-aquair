@@ -31,8 +31,8 @@ export default function InfoSections() {
     <section id="services" className="px-4 py-8 sm:py-[46px]">
       <div className="mx-auto max-w-page">
         <div className="mb-8">
+          <h2 className="section-title">{t.pricingTitle}</h2>
           <div className="card">
-            <h2 className="section-title">{t.pricingTitle}</h2>
             <ul className="list-clean grid list-none gap-2.5 text-[0.95rem] text-muted">
               {pricingItems.map((item) => (
                 <li key={item}>{item}</li>
