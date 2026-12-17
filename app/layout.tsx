@@ -3,6 +3,8 @@ import type { ReactNode } from "react";
 import { LangProvider } from "@/components/LangProvider";
 import "./globals.css";
 
+const SITE_URL = "https://www.apexaquair.com";
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -10,14 +12,14 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://apexaquair.com"),
+  metadataBase: new URL(SITE_URL),
   title: "APEX AQUAIR — Précision climatique, en mer comme à terre.",
   description:
     "Installation, entretien, diagnostic et dépannage frigorifique et climatique pour yachts, navires, résidences et locaux professionnels. Var, Alpes-Maritimes, Bouches-du-Rhône.",
   alternates: { canonical: "/" },
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon.png", sizes: "48x48" },
       { url: "/favicon-192.png", type: "image/png", sizes: "192x192" },
     ],
     apple: "/apple-icon.png",
@@ -25,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "APEX AQUAIR",
     description: "Précision climatique, en mer comme à terre.",
-    url: "https://apexaquair.com",
+    url: SITE_URL,
     siteName: "APEX AQUAIR",
     locale: "fr_FR",
     type: "website",
